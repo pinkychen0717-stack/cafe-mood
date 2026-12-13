@@ -1,0 +1,526 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Noto Sans TC", sans-serif;
+    background-color: #FAF8F3;
+    color: #44382F;
+    line-height: 1.7;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button {
+    font: inherit;
+    cursor: pointer;
+}
+
+.navbar {
+    height: 76px;
+    padding: 0 9%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #FAF8F3;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    border-bottom: 1px solid #EAE4D9;
+}
+
+.logo {
+    font-family: Georgia, serif;
+    font-size: 27px;
+    font-weight: bold;
+    letter-spacing: -1px;
+}
+
+.logo span {
+    color: #B47B55;
+}
+
+.navbar nav {
+    display: flex;
+    gap: 35px;
+}
+
+.navbar nav a {
+    font-size: 14px;
+    color: #74675C;
+    transition: color 0.3s;
+}
+
+.navbar nav a:hover {
+    color: #B47B55;
+}
+
+.hero {
+    min-height: 580px;
+    padding: 100px 10%;
+    display: flex;
+    align-items: center;
+    background:
+        linear-gradient(
+            90deg,
+            rgba(35, 29, 24, 0.68),
+            rgba(35, 29, 24, 0.12)
+        ),
+        url("https://images.unsplash.com/photo-1445116572660-236099ec97a0?w=1600")
+        center/cover no-repeat;
+    color: #FFFFFF;
+}
+
+.hero-content {
+    max-width: 620px;
+}
+
+.eyebrow {
+    font-size: 12px;
+    letter-spacing: 3px;
+    color: #B58B6A;
+    font-weight: bold;
+    margin-bottom: 14px;
+}
+
+.hero .eyebrow {
+    color: #E8C9A9;
+}
+
+.hero h1 {
+    font-family: Georgia, serif;
+    font-size: clamp(42px, 5vw, 64px);
+    line-height: 1.2;
+    margin-bottom: 25px;
+}
+
+.hero-description {
+    font-size: 16px;
+    line-height: 2;
+    color: #F1EAE2;
+    margin-bottom: 35px;
+}
+
+.primary-button {
+    display: inline-block;
+    padding: 13px 32px;
+    background: #F4E9DB;
+    color: #594331;
+    border-radius: 3px;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.primary-button:hover {
+    background: #D8B99B;
+    transform: translateY(-3px);
+}
+
+section:not(.hero) {
+    padding: 90px 10%;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.section-heading h2 {
+    font-size: 30px;
+    font-weight: 500;
+    margin-bottom: 10px;
+}
+
+.section-heading > p:last-child {
+    color: #94877B;
+    font-size: 14px;
+}
+
+.search-section {
+    background: #F1ECE3;
+}
+
+.search-box {
+    max-width: 650px;
+    margin: 0 auto;
+    display: flex;
+    background: white;
+    padding: 7px;
+    border: 1px solid #E6DDD1;
+    border-radius: 5px;
+}
+
+.search-box input {
+    flex: 1;
+    min-width: 0;
+    border: none;
+    outline: none;
+    padding: 12px 16px;
+    font-size: 14px;
+    background: transparent;
+}
+
+.search-box button {
+    border: none;
+    padding: 12px 28px;
+    background: #72563F;
+    color: white;
+    border-radius: 3px;
+    transition: 0.3s;
+}
+
+.search-box button:hover {
+    background: #A47A58;
+}
+
+.explore-section {
+    background: #FAF8F3;
+}
+
+.filter-list {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-bottom: 40px;
+}
+
+.filter-btn {
+    padding: 9px 22px;
+    border: 1px solid #DCD1C4;
+    background: transparent;
+    color: #76685C;
+    border-radius: 30px;
+    transition: 0.3s;
+}
+
+.filter-btn:hover,
+.filter-btn.active {
+    background: #72563F;
+    color: white;
+    border-color: #72563F;
+}
+
+.cafe-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.cafe-card {
+    background: #FFFFFF;
+    border: 1px solid #EAE3D9;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.cafe-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(70, 50, 30, 0.1);
+}
+
+.cafe-card img {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    display: block;
+}
+
+.cafe-info {
+    padding: 20px;
+}
+
+.cafe-area {
+    color: #A47A58;
+    font-size: 12px;
+    margin-bottom: 8px;
+}
+
+.cafe-info h3 {
+    font-size: 19px;
+    font-weight: 500;
+    margin-bottom: 8px;
+}
+
+.cafe-info > p:not(.cafe-area) {
+    color: #94877B;
+    font-size: 13px;
+    margin-bottom: 15px;
+}
+
+.cafe-actions {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.favorite-btn {
+    padding: 7px 16px;
+    border: 1px solid #C9B49E;
+    background: transparent;
+    color: #72563F;
+    border-radius: 20px;
+    font-size: 12px;
+    transition: 0.3s;
+}
+
+.favorite-btn:hover {
+    background: #72563F;
+    color: white;
+}
+
+.detail-btn {
+    border: none;
+    background: transparent;
+    color: #8A684B;
+    font-size: 12px;
+    padding: 7px 5px;
+    transition: 0.3s;
+}
+
+.detail-btn:hover {
+    color: #B47B55;
+    text-decoration: underline;
+}
+
+.recommend-section {
+    background: #F1ECE3;
+}
+
+.mood-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.mood-card {
+    background: #FAF8F3;
+    padding: 40px 20px;
+    text-align: center;
+    border: 1px solid #E8DFD3;
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+.mood-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 25px rgba(80, 60, 40, 0.08);
+}
+
+.mood-card span {
+    font-size: 32px;
+}
+
+.mood-card h3 {
+    font-size: 19px;
+    font-weight: 500;
+    margin: 15px 0 8px;
+}
+
+.mood-card p {
+    color: #94877B;
+    font-size: 13px;
+}
+
+.favorites-section {
+    text-align: center;
+    min-height: 280px;
+}
+
+#favoriteList {
+    color: #94877B;
+    font-size: 14px;
+}
+
+#favoriteList p {
+    margin: 12px 0;
+}
+
+.favorite-remove {
+    margin-left: 10px;
+    border: none;
+    background: transparent;
+    color: #A47A58;
+    cursor: pointer;
+    font-size: 12px;
+}
+
+.modal {
+    position: fixed;
+    inset: 0;
+    background: rgba(35, 29, 24, 0.65);
+    display: none;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    z-index: 1000;
+    overflow-y: auto;
+}
+
+.modal.show {
+    display: flex;
+}
+
+.modal-content {
+    position: relative;
+    width: 100%;
+    max-width: 850px;
+    max-height: 90vh;
+    overflow-y: auto;
+    background: #FAF8F3;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    box-shadow: 0 15px 50px rgba(0, 0, 0, 0.2);
+    animation: modalAppear 0.3s ease;
+}
+
+@keyframes modalAppear {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.modal-close {
+    position: absolute;
+    top: 12px;
+    right: 15px;
+    width: 38px;
+    height: 38px;
+    border: none;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.9);
+    color: #44382F;
+    font-size: 27px;
+    cursor: pointer;
+    z-index: 2;
+}
+
+.modal-content > img {
+    width: 100%;
+    height: 100%;
+    min-height: 450px;
+    object-fit: cover;
+}
+
+.modal-info {
+    padding: 55px 35px 35px;
+}
+
+.modal-info h2 {
+    font-size: 27px;
+    font-weight: 500;
+    margin-bottom: 18px;
+}
+
+.modal-description {
+    color: #82766A;
+    font-size: 14px;
+    line-height: 2;
+    margin-bottom: 28px;
+}
+
+.modal-details {
+    border-top: 1px solid #E5DDD2;
+    border-bottom: 1px solid #E5DDD2;
+    padding: 18px 0;
+    margin-bottom: 25px;
+}
+
+.modal-details p {
+    font-size: 13px;
+    line-height: 2.3;
+    color: #76685C;
+}
+
+.modal-details strong {
+    color: #44382F;
+    font-weight: 500;
+}
+
+#modalFavorite {
+    padding: 10px 22px;
+    font-size: 13px;
+}
+
+footer {
+    background: #44382F;
+    color: #F5EEE5;
+    text-align: center;
+    padding: 45px 20px;
+}
+
+footer h2 {
+    font-family: Georgia, serif;
+    font-size: 27px;
+    margin-bottom: 8px;
+}
+
+footer p {
+    font-size: 12px;
+    color: #C9B9A8;
+    margin-top: 6px;
+}
+
+@media (max-width: 768px) {
+
+    .navbar {
+        height: auto;
+        padding: 18px 5%;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .navbar nav {
+        gap: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero {
+        min-height: 480px;
+        padding: 70px 7%;
+    }
+
+    section:not(.hero) {
+        padding: 65px 7%;
+    }
+
+    .cafe-grid,
+    .mood-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .section-heading h2 {
+        font-size: 25px;
+    }
+
+    .modal-content {
+        grid-template-columns: 1fr;
+        max-width: 480px;
+    }
+
+    .modal-content > img {
+        height: 230px;
+        min-height: 230px;
+    }
+
+    .modal-info {
+        padding: 30px 25px;
+    }
+}
